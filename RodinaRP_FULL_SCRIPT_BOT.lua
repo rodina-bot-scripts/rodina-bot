@@ -1,6 +1,6 @@
 script_name('RodinaBot')
 script_author('you')
-script_version('1.2')
+script_version('1.0')
 
 local imgui    = require 'mimgui'
 local encoding = require 'encoding'
@@ -3322,7 +3322,7 @@ local rbWasOpen = false
 -- При старте качает update.json, сравнивает version с thisScript().version и при отличии
 -- ставит новый .lua (через временный файл) и перезагружает скрипт. Всё в одной таблице UPD.
 local UPD = {
-    JSON_URL = 'https://raw.githubusercontent.com/rodina-bot-scripts/rodina-bot/main/update.json',
+    JSON_URL = 'JSON_URL = 'https://raw.githubusercontent.com/rodina-bot-scripts/rodina-bot/main/update.json',',
     TMP_JSON = DIR .. '\\rodina_update.json.tmp',
     TMP_LUA  = DIR .. '\\rodina_update.lua.tmp',   -- не .lua, чтобы MoonLoader не принял его за скрипт
 }
