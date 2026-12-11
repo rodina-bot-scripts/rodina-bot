@@ -1,6 +1,6 @@
 script_name('RodinaBot')
 script_author('you')
-script_version('1.0')
+script_version('1.1')
 
 local imgui    = require 'mimgui'
 local encoding = require 'encoding'
